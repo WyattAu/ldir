@@ -31,7 +31,7 @@ jobs:
         run: |
           mkdir -p _site
           # Copy static docs site
-          cp -r docs/*.html docs/css docs/js _site/ 2>/dev/null || true
+          cp -r docs/*.html docs/css docs/js docs/sitemap.xml _site/ 2>/dev/null || true
           # Copy WASM playground on top
           cp -r ldir-wasm/playground/* _site/ 2>/dev/null || true
       - name: Add llms.txt and robots.txt
