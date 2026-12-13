@@ -96,6 +96,8 @@ jobs:
     name: Create GitHub Release
     needs: [build-release, publish-dry-run]
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v6

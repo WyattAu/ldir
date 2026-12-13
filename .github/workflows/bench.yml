@@ -20,6 +20,9 @@ concurrency:
   group: bench-${{ github.ref }}
   cancel-in-progress: false
 
+permissions:
+  contents: read
+
 jobs:
   benchmark:
     name: Benchmark (${{ github.event.inputs.profile || 'full' }})
