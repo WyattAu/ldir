@@ -34,6 +34,7 @@ jobs:
             artifact: ldc-windows-x86_64
     steps:
       - uses: actions/checkout@v6
+      - uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6 # v2
 
       - name: Install system dependencies (Ubuntu x86_64)
         if: runner.os == 'Linux' && matrix.target == 'x86_64-unknown-linux-gnu'
